@@ -1,0 +1,322 @@
+.reel {
+  background: linear-gradient(165deg, #0f172ae6 0%, #020617f2 100%);
+  border: 1px solid #38bdf833;
+  border-radius: 24px;
+  grid-template-columns: 1fr;
+  margin: 0 0 clamp(2.5rem, 5vw, 4rem);
+  display: grid;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 30px 80px -32px #0284c773,
+    inset 0 0 0 1px #ffffff08;
+}
+@media (width>=900px) {
+  .reel {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  }
+}
+
+/* Image stage */
+.stage {
+  aspect-ratio: 16 / 10;
+  touch-action: pan-y;
+  background: #0b1424;
+  position: relative;
+  overflow: hidden;
+}
+@media (width>=900px) {
+  .stage {
+    aspect-ratio: auto;
+    min-height: 440px;
+  }
+}
+.layer {
+  visibility: hidden;
+  z-index: 1;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.layer.isActive {
+  visibility: visible;
+  z-index: 3;
+}
+.layer.isPrevious {
+  visibility: visible;
+  z-index: 2;
+}
+.layer.isEntering {
+  animation: wipeIn 1.15s cubic-bezier(0.77, 0, 0.18, 1) both;
+}
+.layer.isLeaving {
+  animation: slideOut 1.15s cubic-bezier(0.77, 0, 0.18, 1) both;
+}
+.zoom {
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  animation: kenBurns calc(var(--slide-ms) + 1.2s) linear both;
+  display: block;
+}
+.stageShade {
+  pointer-events: none;
+  z-index: 4;
+  background:
+    linear-gradient(0deg, #020617b3 0%, #02061700 35%),
+    linear-gradient(180deg, #0206174d 0%, #02061700 25%);
+  position: absolute;
+  inset: 0;
+}
+@media (width>=900px) {
+  .stageShade {
+    background:
+      linear-gradient(270deg, #020617e6 0%, #02061700 30%),
+      linear-gradient(0deg, #0206178c 0%, #02061700 30%);
+  }
+}
+
+@keyframes wipeIn {
+  from {
+    clip-path: inset(0 0 0 100%);
+    transform: translateX(6%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: translateX(0);
+  }
+}
+@keyframes slideOut {
+  from {
+    filter: brightness(1);
+    transform: translateX(0);
+  }
+  to {
+    filter: brightness(0.45);
+    transform: translateX(-8%);
+  }
+}
+@keyframes kenBurns {
+  from {
+    transform: scale(1.07);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Text panel */
+.panel {
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  display: flex;
+}
+.copyStack {
+  display: grid;
+}
+.copy {
+  visibility: hidden;
+  grid-area: 1 / 1;
+  transition: visibility 0s linear 0.4s;
+}
+.copy.isActive {
+  visibility: visible;
+  transition: none;
+}
+.copy > * {
+  opacity: 0;
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+  transform: translateY(14px);
+}
+.copy.isActive > * {
+  opacity: 1;
+  transition:
+    opacity 0.6s ease,
+    transform 0.7s cubic-bezier(0.2, 1, 0.3, 1);
+  transform: none;
+}
+.copy.isActive > :nth-child(1) {
+  transition-delay: 0.3s;
+}
+.copy.isActive > :nth-child(2) {
+  transition-delay: 0.38s;
+}
+.copy.isActive > :nth-child(3) {
+  transition-delay: 0.46s;
+}
+.copy.isActive > :nth-child(4) {
+  transition-delay: 0.54s;
+}
+.copy.isActive > :nth-child(5) {
+  transition-delay: 0.62s;
+}
+.copy.isActive > :nth-child(6) {
+  transition-delay: 0.7s;
+}
+.counter {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+  margin: 0 0 0.9rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+.company {
+  letter-spacing: -0.04em;
+  background: linear-gradient(90deg, #f8fafc 0%, #c4b5fd 55%, #7dd3fc 100%);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  margin: 0 0 0.6rem;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.05;
+}
+.role {
+  color: #bae6fd;
+  background: #0e74902e;
+  border: 1px solid #38bdf859;
+  border-radius: 999px;
+  width: fit-content;
+  margin: 0 0 1.1rem;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.text {
+  color: #cbd5e1;
+  margin: 0 0 1.1rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+.products {
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.products li {
+  color: #e2e8f0;
+  background: #1e293b99;
+  border: 1px solid #94a3b833;
+  border-radius: 8px;
+  padding: 0.28rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.credit {
+  color: #64748b;
+  margin: 0;
+  font-size: 0.7rem;
+}
+
+/* Tabs with progress bars, and the pause button */
+.controls {
+  align-items: flex-end;
+  gap: 1rem;
+  display: flex;
+}
+.tabs {
+  flex: 1;
+  gap: 0.75rem;
+  display: flex;
+}
+.tab {
+  text-align: left;
+  cursor: pointer;
+  color: #64748b;
+  background: none;
+  border: none;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.55rem;
+  padding: 0.25rem 0;
+  transition: color 0.3s;
+  display: flex;
+}
+.tab:hover,
+.tabActive {
+  color: #f1f5f9;
+}
+.tab:focus-visible,
+.playButton:focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.tabLabel {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.track {
+  background: #94a3b833;
+  border-radius: 999px;
+  width: 100%;
+  height: 3px;
+  position: relative;
+  overflow: hidden;
+}
+.fill,
+.fillDone {
+  transform-origin: 0;
+  background: linear-gradient(90deg, #7dd3fc, #c4b5fd);
+  border-radius: inherit;
+  position: absolute;
+  inset: 0;
+}
+.fill {
+  animation: fill var(--slide-ms) linear both;
+}
+.fillDone {
+  opacity: 0.45;
+}
+@keyframes fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.playButton {
+  color: #e2e8f0;
+  cursor: pointer;
+  background: #1e293b99;
+  border: 1px solid #94a3b840;
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+  display: flex;
+}
+.playButton:hover {
+  background: #38bdf833;
+  border-color: #7dd3fc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer.isEntering,
+  .layer.isLeaving,
+  .zoom {
+    animation: none;
+  }
+  .copy > *,
+  .copy.isActive > * {
+    transition: none;
+    transform: none;
+  }
+}

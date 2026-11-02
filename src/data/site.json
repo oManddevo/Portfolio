@@ -259,23 +259,31 @@
     ]
   },
   "feedback": {
-    "lead": "Much of my impact comes from the teams I work with: leading pods, mentoring engineers, and turning cross-functional ideas into shipped products.",
+    "lead": "Much of my impact comes from the teams I work with: leading pods at Airbnb, founding a 0-to-1 product team at HealthTap, and building shared tools for Amazon teams.",
     "highlights": [
       {
         "value": "6",
         "label": "Engineers mentored as a tech lead at Airbnb"
       },
       {
-        "value": "3",
-        "label": "Pods brought onto Claude Code for 40% faster delivery"
+        "value": "40%",
+        "label": "Faster delivery after driving Claude Code adoption across 3 Airbnb pods"
       },
       {
-        "value": "4",
-        "label": "Identity and payment services led as tech lead behind Airbnb guest checkout"
+        "value": "0→1",
+        "label": "Founding engineer on HealthTap’s choose-your-doctor Virtual Primary Care product"
       },
       {
         "value": "50K+",
         "label": "Monthly virtual visits on the HealthTap video and chat platform, at 99.9% uptime"
+      },
+      {
+        "value": "25+",
+        "label": "Checkout and seller billing features shipped at Amazon for 5M+ users"
+      },
+      {
+        "value": "6",
+        "label": "Shared React component libraries built for Amazon brand protection dashboards"
       }
     ],
     "testimonials": []

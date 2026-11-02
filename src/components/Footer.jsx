@@ -1,17 +1,22 @@
+import { useRef } from "react";
 import { ArrowUp } from "lucide-react";
 import Magnetic from "./Magnetic";
 import { socialLinks } from "../data/contact";
+import { useSectionTransition } from "../hooks/useSectionTransition";
 import sectionStyles from "../styles/Sections.module.css";
 import styles from "../styles/Footer.module.css";
 
 const Footer = () => {
+  const sectionRef = useRef(null);
+  useSectionTransition(sectionRef);
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
-    <footer className={styles.footer} id="work-together">
-      <div className={sectionStyles.arsenalHeaderBlock}>
+    <footer ref={sectionRef} className={styles.footer} id="work-together">
+      <div data-reveal className={sectionStyles.arsenalHeaderBlock}>
         <div className={sectionStyles.arsenalEyebrow}>
           <span className={sectionStyles.arsenalEyebrowDot} aria-hidden="true" />
           CONTACT
@@ -22,7 +27,7 @@ const Footer = () => {
         <p className={sectionStyles.arsenalLead}>Let&apos;s connect and discuss to make your next project Amazing.</p>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 w-full flex flex-col justify-center h-full relative z-10">
+      <div data-reveal className="max-w-7xl mx-auto px-6 w-full flex flex-col justify-center h-full relative z-10">
         <div className="flex flex-col justify-center items-center gap-8 pt-10">
           <div className="flex gap-8 justify-center mb-2 contact-gap">
             {socialLinks.map(({ label, href, Icon, external }) => (

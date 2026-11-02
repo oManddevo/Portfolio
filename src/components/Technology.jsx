@@ -1,12 +1,8 @@
 import { useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useGSAP } from "@gsap/react";
 import site from "../data/site.json";
 import { skillIcon } from "../data/skillIcons";
+import { useSectionTransition } from "../hooks/useSectionTransition";
 import styles from "../styles/Sections.module.css";
-
-gsap.registerPlugin(ScrollTrigger);
 
 const legendTiers = [
   { label: "Novice", filled: 1, legendClass: styles.legendNovice },
@@ -39,32 +35,13 @@ function SkillDots({ level }) {
 
 const Technology = () => {
   const sectionRef = useRef(null);
-
-  useGSAP(
-    () => {
-      const section = sectionRef.current;
-      if (!section) return;
-      gsap.fromTo(
-        ".technology-reveal",
-        { y: 50, opacity: 0 },
-        {
-          y: 0,
-          opacity: 1,
-          duration: 1,
-          stagger: 0.1,
-          ease: "power3.out",
-          scrollTrigger: { trigger: section, start: "top 75%" },
-        },
-      );
-    },
-    { scope: sectionRef },
-  );
+  useSectionTransition(sectionRef);
 
   return (
     <section ref={sectionRef} className={styles.technologySection} id="technology">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="technology-reveal">
-          <div className={styles.arsenalHeaderBlock}>
+        <div>
+          <div data-reveal className={styles.arsenalHeaderBlock}>
             <div className={styles.arsenalEyebrow}>
               <span className={styles.arsenalEyebrowDot} aria-hidden />
               Tech stack
@@ -83,7 +60,7 @@ const Technology = () => {
             </div>
           </div>
 
-          <div className={styles.arsenalGrid}>
+          <div data-reveal className={styles.arsenalGrid}>
             {site.skills.groups.map((group, groupIndex) => {
               const GroupIcon = skillIcon(group.icon);
               return (

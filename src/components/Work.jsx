@@ -1,7 +1,9 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ChevronDown, ChevronUp, X } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import { projects } from "../data/projects";
+import { useSectionTransition } from "../hooks/useSectionTransition";
 import sectionStyles from "../styles/Sections.module.css";
 import styles from "../styles/Work.module.css";
 
@@ -21,6 +23,13 @@ function hasGithubLink(project) {
 const Work = ({ standalone = false }) => {
   const [showAll, setShowAll] = useState(standalone);
   const [lightbox, setLightbox] = useState(null);
+  const sectionRef = useRef(null);
+  useSectionTransition(sectionRef);
+
+  // Show More / Less changes the page height, so the scroll transitions further down need new positions.
+  useEffect(() => {
+    ScrollTrigger.refresh();
+  }, [showAll]);
 
   const visibleProjects = showAll ? projects : projects.slice(0, INITIAL_COUNT);
   const canToggle = !standalone && projects.length > INITIAL_COUNT;
@@ -41,9 +50,13 @@ const Work = ({ standalone = false }) => {
 
   return (
     <>
-      <section className={`${styles.workSection} ${standalone ? styles.workSectionStandalone : ""}`} id="project">
+      <section
+        ref={sectionRef}
+        className={`${styles.workSection} ${standalone ? styles.workSectionStandalone : ""}`}
+        id="project"
+      >
         <div className={styles.workContainer}>
-          <div className={sectionStyles.arsenalHeaderBlock}>
+          <div data-reveal className={sectionStyles.arsenalHeaderBlock}>
             <div className={sectionStyles.arsenalEyebrow}>
               <span className={sectionStyles.arsenalEyebrowDot} aria-hidden="true" />
               PROJECTS
@@ -54,7 +67,7 @@ const Work = ({ standalone = false }) => {
             <p className={sectionStyles.arsenalLead}>A collection of innovative solutions and creative projects</p>
           </div>
 
-          <div className={styles.projectGrid}>
+          <div data-reveal className={styles.projectGrid}>
             {visibleProjects.map((project, i) => {
               const kind = getProjectKind(project);
               const showLive = (kind === "live" || kind === "nda") && !!project.liveUrl;

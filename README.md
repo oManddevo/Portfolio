@@ -30,10 +30,12 @@ content with `src/data/validateSite.js` before writing.
 | Icons available to skill cards | `src/data/skillIcons.js` |
 | Project cards | `src/data/projects.js` |
 | About layout, team note and stats | `src/components/About.jsx` |
+| Employer slideshow in About (Airbnb, HealthTap, Amazon: text, images, timing) | `src/components/ExperienceReel.jsx`, images in `public/images/experience/` |
 | Tech stack cards | `src/components/Technology.jsx` |
 | Feedback (team collaboration highlights + testimonials) | `src/components/Feedback.jsx` |
 | Hero (particle name, rotating specialties, headline + buttons, side social links) | `src/components/Hero.jsx`, `src/components/ParticleText.jsx` |
-| Hero overlay and desktop nav styles | `public/assets/reference-home.css` (loaded from `index.html`) |
+| Hero overlay, hero vignette and desktop nav styles | `public/assets/reference-home.css` (loaded from `index.html`) |
+| Scroll transitions between sections (content rises in, previous section recedes; hero pins while its copy leaves) | `src/hooks/useSectionTransition.js`, `src/components/Hero.jsx` |
 | Content editor | `src/editor/Editor.jsx` |
 | Images | `public/images/` |
 
