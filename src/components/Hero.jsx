@@ -111,15 +111,17 @@ const Hero = () => {
         <Canvas camera={{ position: [0, 0, 35], fov: 45 }} frameloop={inView ? "always" : "never"} dpr={[1, 2]}>
           <color attach="background" args={["#050a14"]} />
           <ambientLight intensity={0.5} />
-          <ParticleText isExpanded={!isLoading} text="TIM STEARNS" />
+          <ParticleText isExpanded={!isLoading} text="THOMAS REDDY" />
           <EffectComposer>
             <Bloom luminanceThreshold={0.2} luminanceSmoothing={0.9} height={300} intensity={1.5} />
           </EffectComposer>
         </Canvas>
       </div>
 
-      {/* Pinned stage: stays on screen for the first half screen of scrolling while the copy leaves. */}
-      <div className="sticky top-0 h-dvh overflow-hidden">
+      {/* Pinned stage: stays on screen for the first half screen of scrolling while the copy leaves. It lets the
+          pointer through to the particle canvas underneath (the mouse-over effect on the name); only the copy block
+          (.reference-home__content, pointer-events: auto) takes clicks. */}
+      <div className="sticky top-0 h-dvh overflow-hidden pointer-events-none">
         <div ref={vignetteRef} className="reference-home__vignette" aria-hidden />
 
         <div ref={copyRef} className="absolute inset-0">

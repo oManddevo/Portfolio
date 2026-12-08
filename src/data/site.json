@@ -1,58 +1,175 @@
 {
   "contact": {
-    "email": "jamesstearns917@gmail.com",
-    "whatsapp": "+19414170729",
-    "linkedin": "https://www.linkedin.com/in/james-s-760a10230/",
+    "email": "thomasreddydev@gmail.com",
+    "whatsapp": "",
+    "linkedin": "https://www.linkedin.com/in/thomaspaulreddy/",
     "github": "https://github.com/newsfriend"
   },
   "hero": {
-    "title": "Senior AI Full Stack Engineer",
+    "title": "Senior Software Engineer",
     "specialties": [
-      "Healthcare & E-commerce",
-      "LLM Integration",
-      "Python & TypeScript"
+      "Agentic AI & LLM Apps",
+      "Claude Code, MCP & RAG",
+      "Fintech & Payments"
     ],
-    "headline": "AI systems. Scalable products. Real impact.",
-    "subtitle": "10+ years building production web applications with AI integrations. Specializing in Python, React, Next.js, and LLM-powered features."
+    "headline": "Agentic AI. Fintech-grade systems. Real impact.",
+    "subtitle": "15 years building fintech software, from card tokenization and core banking to LLM apps. Specializing in Python, FastAPI, LangGraph, and TypeScript."
   },
   "summary": [
-    "AI-native Senior Full Stack Engineer with 10+ years building LLM-powered products, HIPAA-compliant healthcare platforms, and high-traffic e-commerce systems.",
-    "Contributed to Airbnb's Reserve Now, Pay Later and AI customer service agent, HealthTap's Virtual Primary Care and Prime, and Amazon's Brand Registry and Project Zero. Works across Python/FastAPI, TypeScript/Node.js, and React/Next.js on AWS, and uses Claude Code daily to deliver faster without trading off reliability."
+    "Senior Software Engineer with 15 years in fintech software development, building agentic AI and LLM apps with Claude Code, MCP, and RAG on AWS.",
+    "At Zocks, builds Python and FastAPI services that turn advisor conversations into structured CRM data, using LangGraph to orchestrate extraction and hybrid search to retrieve relevant context, with validation checks that cut unsupported field values by 42%. Earlier work spans card tokenization at Ramp, core banking at Nymbus, and merchant payments at GlobalPay Solutions."
   ],
   "skills": {
-    "lead": "My core stack across AI, full-stack development, Whop monetization, workflow automation, and Android security.",
+    "lead": "My core stack across agentic AI, backend and frontend development, RAG and evaluation, data and cloud, and the payment and banking systems fintech runs on.",
     "groups": [
       {
-        "title": "AI / LLM",
+        "title": "Agentic AI & LLMs",
         "accent": "purple",
         "proficiency": 90,
-        "icon": "Cpu",
-        "summary": "Production AI systems with OpenAI and Anthropic—agents, RAG pipelines, and LLM features wired into real products and APIs.",
+        "icon": "Bot",
+        "summary": "Multi-agent LangGraph workflows on Azure OpenAI and Claude models that turn advisor meetings into structured CRM data, built AI-native with Claude Code.",
         "skills": [
           {
-            "name": "OpenAI",
+            "name": "LangGraph",
             "level": 5,
-            "icon": "Sparkles"
+            "icon": "Workflow"
           },
           {
-            "name": "Anthropic",
+            "name": "LangChain",
+            "level": 5,
+            "icon": "Link2"
+          },
+          {
+            "name": "Claude API",
             "level": 5,
             "icon": "MessageSquare"
           },
           {
-            "name": "AI Agents",
+            "name": "Azure OpenAI",
             "level": 5,
-            "icon": "Bot"
+            "icon": "Sparkles"
           },
           {
-            "name": "RAG Systems",
+            "name": "Claude Code",
+            "level": 5,
+            "icon": "Terminal"
+          },
+          {
+            "name": "MCP",
             "level": 4,
             "icon": "Network"
+          }
+        ]
+      },
+      {
+        "title": "Languages & Backend",
+        "accent": "orange",
+        "proficiency": 90,
+        "icon": "Server",
+        "summary": "Python, Go, C#/.NET 8 and C++ services, from FastAPI and Flask REST APIs to event-driven ASP.NET Core microservices and multithreaded daemons.",
+        "skills": [
+          {
+            "name": "Python",
+            "level": 5,
+            "icon": "FileCode"
           },
           {
-            "name": "LLM Integrations",
+            "name": "C# / .NET 8",
             "level": 5,
+            "icon": "Code2"
+          },
+          {
+            "name": "Go",
+            "level": 4,
+            "icon": "Server"
+          },
+          {
+            "name": "C++",
+            "level": 4,
+            "icon": "Cpu"
+          },
+          {
+            "name": "FastAPI",
+            "level": 5,
+            "icon": "Zap"
+          },
+          {
+            "name": "Flask",
+            "level": 5,
+            "icon": "Network"
+          }
+        ]
+      },
+      {
+        "title": "Frontend & Dashboards",
+        "accent": "cyan",
+        "proficiency": 84,
+        "icon": "Code2",
+        "summary": "TypeScript, React and Next.js interfaces like the advisor review dashboard, plus typed API clients and merchant reporting dashboards.",
+        "skills": [
+          {
+            "name": "TypeScript",
+            "level": 5,
+            "icon": "FileCode"
+          },
+          {
+            "name": "React",
+            "level": 5,
+            "icon": "Code2"
+          },
+          {
+            "name": "Next.js",
+            "level": 5,
+            "icon": "Globe"
+          },
+          {
+            "name": "Tailwind CSS",
+            "level": 5,
+            "icon": "Sparkles"
+          },
+          {
+            "name": "Typed API Clients",
+            "level": 4,
             "icon": "Link2"
+          },
+          {
+            "name": "ASP.NET MVC",
+            "level": 4,
+            "icon": "Layers"
+          }
+        ]
+      },
+      {
+        "title": "RAG & Evaluation",
+        "accent": "indigo",
+        "proficiency": 88,
+        "icon": "Brain",
+        "summary": "Hybrid Elasticsearch and pgvector retrieval, grounding checks that keep LLM output tied to its source, and a pytest eval suite gating every model change.",
+        "skills": [
+          {
+            "name": "RAG Pipelines",
+            "level": 5,
+            "icon": "Workflow"
+          },
+          {
+            "name": "pgvector",
+            "level": 5,
+            "icon": "Database"
+          },
+          {
+            "name": "Hybrid Search",
+            "level": 5,
+            "icon": "Search"
+          },
+          {
+            "name": "LLM Evaluation",
+            "level": 5,
+            "icon": "Brain"
+          },
+          {
+            "name": "Grounding Checks",
+            "level": 5,
+            "icon": "ShieldCheck"
           },
           {
             "name": "Prompt Engineering",
@@ -62,228 +179,111 @@
         ]
       },
       {
-        "title": "Languages & Backend",
-        "accent": "orange",
-        "proficiency": 88,
-        "icon": "Server",
-        "summary": "High-performance backends and automation services in Python and Golang—APIs, bots, scraping, and scalable system design.",
-        "skills": [
-          {
-            "name": "Python",
-            "level": 5,
-            "icon": "FileCode"
-          },
-          {
-            "name": "Golang",
-            "level": 5,
-            "icon": "Server"
-          },
-          {
-            "name": "REST APIs",
-            "level": 5,
-            "icon": "Network"
-          },
-          {
-            "name": "Bot Systems",
-            "level": 5,
-            "icon": "Bot"
-          },
-          {
-            "name": "Web Scraping",
-            "level": 5,
-            "icon": "Globe"
-          },
-          {
-            "name": "Reverse Engineering",
-            "level": 5,
-            "icon": "Lock"
-          }
-        ]
-      },
-      {
-        "title": "Frontend & Mobile",
-        "accent": "cyan",
-        "proficiency": 85,
-        "icon": "Code2",
-        "summary": "Modern web and mobile experiences with React, Next.js, and React Native—fast UIs, SSR, and production-ready product surfaces.",
-        "skills": [
-          {
-            "name": "React (Next.js)",
-            "level": 5,
-            "icon": "Code2"
-          },
-          {
-            "name": "React Native",
-            "level": 4,
-            "icon": "Smartphone"
-          },
-          {
-            "name": "TypeScript",
-            "level": 4,
-            "icon": "FileCode"
-          },
-          {
-            "name": "SSR & Routing",
-            "level": 4,
-            "icon": "Globe"
-          },
-          {
-            "name": "SaaS UI",
-            "level": 5,
-            "icon": "Sparkles"
-          },
-          {
-            "name": "Mobile Apps",
-            "level": 4,
-            "icon": "Smartphone"
-          }
-        ]
-      },
-      {
-        "title": "Whop Platform",
-        "accent": "indigo",
-        "proficiency": 87,
-        "icon": "Zap",
-        "summary": "Building and monetizing products on Whop—payments, auth, webhooks, and real-time features for marketplaces and digital businesses.",
-        "skills": [
-          {
-            "name": "Whop SDK",
-            "level": 5,
-            "icon": "Zap"
-          },
-          {
-            "name": "Payments",
-            "level": 5,
-            "icon": "Link2"
-          },
-          {
-            "name": "Auth Flows",
-            "level": 5,
-            "icon": "Lock"
-          },
-          {
-            "name": "Webhooks",
-            "level": 5,
-            "icon": "Webhook"
-          },
-          {
-            "name": "Real-time",
-            "level": 4,
-            "icon": "Network"
-          },
-          {
-            "name": "Monetization",
-            "level": 5,
-            "icon": "Sparkles"
-          }
-        ]
-      },
-      {
-        "title": "Workflow Automation",
+        "title": "Data & Cloud",
         "accent": "green",
-        "proficiency": 86,
-        "icon": "Workflow",
-        "summary": "End-to-end workflow orchestration with n8n, Make.com, and Zapier—connecting APIs, CRMs, chat apps, and business automation.",
+        "proficiency": 87,
+        "icon": "Database",
+        "summary": "PostgreSQL, SQL Server, Redis and MongoDB on AWS, with Docker and Kubernetes, RabbitMQ events, and CI in GitHub Actions and Jenkins.",
         "skills": [
           {
-            "name": "n8n",
+            "name": "PostgreSQL",
             "level": 5,
-            "icon": "Workflow"
+            "icon": "Database"
           },
           {
-            "name": "Make.com",
+            "name": "SQL Server",
             "level": 5,
-            "icon": "Network"
+            "icon": "Database"
           },
           {
-            "name": "Zapier",
-            "level": 4,
+            "name": "Redis",
+            "level": 5,
             "icon": "Zap"
           },
           {
-            "name": "Orchestration",
-            "level": 5,
-            "icon": "Link2"
-          },
-          {
-            "name": "CRM Automation",
+            "name": "RabbitMQ",
             "level": 4,
-            "icon": "MessageSquare"
+            "icon": "Webhook"
           },
           {
-            "name": "BPA Systems",
+            "name": "AWS",
             "level": 5,
-            "icon": "Webhook"
+            "icon": "Cloud"
+          },
+          {
+            "name": "Kubernetes",
+            "level": 4,
+            "icon": "Container"
           }
         ]
       },
       {
-        "title": "Android & Security",
+        "title": "Fintech & Payments",
         "accent": "rose",
-        "proficiency": 84,
-        "icon": "Shield",
-        "summary": "Android analysis, anti-bot systems, and Play Integrity—low-level debugging and security work across mobile automation ecosystems.",
+        "proficiency": 92,
+        "icon": "Landmark",
+        "summary": "PCI DSS card tokenization, NACHA ACH intake, posting and ledger engines for deposit and loan accounts, and core migrations reconciled before cutover.",
         "skills": [
           {
-            "name": "Play Integrity",
+            "name": "Card Tokenization",
+            "level": 5,
+            "icon": "CreditCard"
+          },
+          {
+            "name": "PCI DSS",
             "level": 5,
             "icon": "Shield"
           },
           {
-            "name": "Android Analysis",
+            "name": "ACH / NACHA",
             "level": 5,
-            "icon": "Smartphone"
+            "icon": "Banknote"
           },
           {
-            "name": "Anti-bot",
+            "name": "Ledger Systems",
             "level": 5,
-            "icon": "Lock"
+            "icon": "Receipt"
           },
           {
-            "name": "Low-level Debug",
-            "level": 4,
-            "icon": "Terminal"
-          },
-          {
-            "name": "API Integrations",
+            "name": "Reconciliation",
             "level": 5,
-            "icon": "Link2"
+            "icon": "Scale"
           },
           {
-            "name": "Device Attestation",
-            "level": 4,
-            "icon": "Cpu"
+            "name": "Core Banking",
+            "level": 5,
+            "icon": "Landmark"
           }
         ]
       }
     ]
   },
   "feedback": {
-    "lead": "Much of my impact comes from the teams I work with: leading pods at Airbnb, founding a 0-to-1 product team at HealthTap, and building shared tools for Amazon teams.",
+    "lead": "Much of what I build is relied on by other people: advisors who review AI-extracted fields at Zocks, services kept out of PCI scope at Ramp, and community banks and credit unions moving onto Nymbus.",
     "highlights": [
       {
-        "value": "6",
-        "label": "Engineers mentored as a tech lead at Airbnb"
+        "value": "42%",
+        "label": "Fewer hallucinated values after routing low-confidence fields to human review at Zocks"
       },
       {
-        "value": "40%",
-        "label": "Faster delivery after driving Claude Code adoption across 3 Airbnb pods"
+        "value": "370+",
+        "label": "eMoney and RightCapital fields Zocks fills per meeting, mapped by the extraction pipeline"
       },
       {
-        "value": "0→1",
-        "label": "Founding engineer on HealthTap’s choose-your-doctor Virtual Primary Care product"
+        "value": "40+",
+        "label": "Two-way CRM and planning integrations fed by the Zocks sync services"
       },
       {
-        "value": "50K+",
-        "label": "Monthly virtual visits on the HealthTap video and chat platform, at 99.9% uptime"
+        "value": "$22.3B",
+        "label": "2023 payment volume on the Ramp platform served by the transaction data layer"
       },
       {
-        "value": "25+",
-        "label": "Checkout and seller billing features shipped at Amazon for 5M+ users"
+        "value": "55%",
+        "label": "More ACH processing capacity at Nymbus, with a per-entry audit trail"
       },
       {
-        "value": "6",
-        "label": "Shared React component libraries built for Amazon brand protection dashboards"
+        "value": "30%",
+        "label": "Lower resource use after rewriting GlobalPay's desktop transaction agent"
       }
     ],
     "testimonials": []

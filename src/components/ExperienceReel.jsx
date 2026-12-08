@@ -4,43 +4,57 @@ import styles from "../styles/ExperienceReel.module.css";
 
 const SLIDE_MS = 6500;
 
-// One slide per employer, newest first. Text comes from the resume; images are each company's own press imagery.
+// One slide per employer, newest first. Text comes from the resume; images are each company's own product,
+// press or careers imagery. `tab` is an optional shorter name for the tab row.
 const slides = [
   {
-    company: "Airbnb",
-    role: "Tech lead · Guest checkout",
-    text: "Led the identity and payment services behind guest checkout, and contributed to Reserve Now, Pay Later, Total Price Display and the AI customer service agent.",
-    products: ["Reserve Now, Pay Later", "Total Price Display", "AI support agent"],
-    image: "airbnb",
+    company: "Zocks",
+    role: "Senior engineer · Agentic AI",
+    text: "Builds the LangGraph and FastAPI services that map advisor meetings to 370+ eMoney and RightCapital fields, with grounding checks that cut hallucinated values 42%.",
+    products: ["Meeting-to-CRM pipeline", "Grounded validation", "Advisor review dashboard"],
+    image: "zocks",
     width: 1600,
     height: 1066,
-    position: "center 40%",
-    alt: "An Airbnb host welcomes two guests arriving with suitcases",
-    credit: "Airbnb Newsroom",
+    position: "center",
+    alt: "A video meeting beside Zocks live meeting analysis and an annual review summary",
+    credit: "Zocks",
   },
   {
-    company: "HealthTap",
-    role: "Founding engineer · Virtual care",
-    text: "Founding engineer on Virtual Primary Care, and scaled the video and chat platform to 50K+ visits a month at 99.9% uptime.",
-    products: ["Virtual Primary Care", "HealthTap Prime", "Ubie partnership"],
-    image: "healthtap",
+    company: "Ramp",
+    role: "Senior engineer · Card tokenization",
+    text: "Re-architected the PCI DSS card token registry and built the tokenization API and transaction data layer for a platform that reached $22.3B in 2023 payment volume.",
+    products: ["Card token registry", "Tokenization API", "Transaction data layer"],
+    image: "ramp",
+    width: 1600,
+    height: 1066,
+    position: "center 45%",
+    alt: "A hand holding a Ramp card over a card reader",
+    credit: "Ramp",
+  },
+  {
+    company: "Nymbus",
+    role: "Core systems developer · Banking",
+    text: "Migrated accounts off legacy cores with automated reconciliation, rebuilt ACH intake for 55% more capacity, and built posting and ledger services for deposit and loan accounts.",
+    products: ["Core banking migration", "ACH intake pipeline", "Posting & ledger engine"],
+    image: "nymbus",
+    width: 1600,
+    height: 1066,
+    position: "center 35%",
+    alt: "A professional working at a laptop in a modern office",
+    credit: "Nymbus careers",
+  },
+  {
+    company: "GlobalPay Solutions",
+    tab: "GlobalPay",
+    role: "Full stack engineer · Merchant payments",
+    text: "Rewrote the merchant desktop agent in C++, cutting resource use 30%, and built the mobile top-up and bill-payment engine and the merchant reporting portal.",
+    products: ["Desktop transaction agent", "Top-up & bill-pay engine", "Admin & reporting portal"],
+    image: "globalpay",
     width: 1600,
     height: 900,
-    position: "left center",
-    alt: "HealthTap app screens for Dr. A.I., its virtual physician assistant",
-    credit: "HealthTap via PR Newswire",
-  },
-  {
-    company: "Amazon",
-    role: "Brand protection · Checkout",
-    text: "Built brand protection APIs for Brand Registry, Transparency and Project Zero, and shipped 25+ checkout and seller billing features for 5M+ users.",
-    products: ["Brand Registry", "Transparency", "Project Zero"],
-    image: "amazon",
-    width: 1600,
-    height: 1066,
-    position: "center 55%",
-    alt: "A smiling customer opens a box with the Amazon smile logo",
-    credit: "About Amazon",
+    position: "center",
+    alt: "GlobalPay Solutions products, including RecarGO! and YoVendoRecarga, on laptops, a tablet and phones",
+    credit: "GlobalPay Solutions",
   },
 ];
 
@@ -195,7 +209,7 @@ export default function ExperienceReel() {
                 className={`${styles.tab} ${i === active ? styles.tabActive : ""}`}
                 onClick={() => goTo(i)}
               >
-                <span className={styles.tabLabel}>{slide.company}</span>
+                <span className={styles.tabLabel}>{slide.tab ?? slide.company}</span>
                 <span className={styles.track} aria-hidden>
                   {i === active ? (
                     <span

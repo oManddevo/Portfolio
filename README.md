@@ -30,7 +30,7 @@ content with `src/data/validateSite.js` before writing.
 | Icons available to skill cards | `src/data/skillIcons.js` |
 | Project cards | `src/data/projects.js` |
 | About layout, team note and stats | `src/components/About.jsx` |
-| Employer slideshow in About (Airbnb, HealthTap, Amazon: text, images, timing) | `src/components/ExperienceReel.jsx`, images in `public/images/experience/` |
+| Employer slideshow in About (Zocks, Ramp, Nymbus, GlobalPay Solutions: text, images, timing) | `src/components/ExperienceReel.jsx`, images in `public/images/experience/` |
 | Tech stack cards | `src/components/Technology.jsx` |
 | Feedback (team collaboration highlights + testimonials) | `src/components/Feedback.jsx` |
 | Hero (particle name, rotating specialties, headline + buttons, side social links) | `src/components/Hero.jsx`, `src/components/ParticleText.jsx` |

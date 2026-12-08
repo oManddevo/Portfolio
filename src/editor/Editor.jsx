@@ -307,7 +307,7 @@ export default function Editor() {
               <Field label="Email">
                 <TextInput type="email" value={site.contact.email} onChange={set("contact", "email")} />
               </Field>
-              <Field label="WhatsApp number" hint="With country code, e.g. +1 941 417 0729">
+              <Field label="WhatsApp number" hint="With country code, e.g. +1 305 555 0123">
                 <TextInput type="tel" value={site.contact.whatsapp} onChange={set("contact", "whatsapp")} />
               </Field>
               <Field label="LinkedIn URL">
@@ -426,7 +426,7 @@ export default function Editor() {
                         <TextInput
                           value={testimonial.role}
                           onChange={(role) => setTestimonial({ ...testimonial, role })}
-                          placeholder="Engineering Manager, Airbnb"
+                          placeholder="Engineering Manager, Zocks"
                         />
                       </Field>
                     </div>

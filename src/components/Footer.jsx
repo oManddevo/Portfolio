@@ -47,7 +47,7 @@ const Footer = () => {
 
         <div className="flex flex-col-reverse md:flex-row justify-between items-center gap-6 md:gap-0 border-t border-white/10 pt-8 mt-16 md:mt-20 pb-8">
           <div className="flex flex-col md:flex-row gap-2 md:gap-8 items-center md:items-start text-center md:text-left">
-            <p className="text-gray-500 text-sm">© 2026 Tim Stearns</p>
+            <p className="text-gray-500 text-sm">© 2026 Thomas Reddy</p>
             <p className="text-gray-600 text-sm hidden md:block">Designed &amp; Built with passion.</p>
           </div>
           <div className="flex items-center gap-6">

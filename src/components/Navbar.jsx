@@ -108,7 +108,7 @@ const Navbar = () => {
               className="header-logo relative z-50 text-white font-bold text-xl tracking-tighter cursor-pointer p-2 block mix-blend-difference"
             >
               <span className="text-sky-200">
-                <img src="/images/ts-logo.png" alt="Tim Stearns logo" height={80} width={80} style={{ borderRadius: "50%" }} />
+                <img src="/images/ts-logo.png" alt="Thomas Reddy logo" height={80} width={80} style={{ borderRadius: "50%" }} />
               </span>
             </a>
           </Magnetic>

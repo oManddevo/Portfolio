@@ -6,13 +6,13 @@ import { useSectionTransition } from "../hooks/useSectionTransition";
 import styles from "../styles/Sections.module.css";
 
 const teamNote =
-  "Backed by a small team and a network of specialized developers and researchers, allowing us to handle multiple projects, scale to larger engagements, and collaborate with everyone from early-stage startups to established businesses.";
+  "Based in Miami and working remotely with US teams since 2019. Builds AI-native with Claude Code and Cursor, with every prompt or model change gated by an evaluation suite on labeled transcripts.";
 
 const stats = [
-  { value: "10+", label: "Years Exp." },
-  { value: "40+", label: "Projects" },
-  { value: "AI / Web", label: "Focus" },
-  { value: "Whop", label: "Monetization" },
+  { value: "15+", label: "Years Exp." },
+  { value: "−42%", label: "Hallucinations" },
+  { value: "PCI DSS", label: "Tokenization" },
+  { value: "Fintech", label: "Focus" },
 ];
 
 const About = () => {
@@ -26,7 +26,7 @@ const About = () => {
         <div className={styles.heroGrid}>
           <div data-reveal className="w-full md:w-1/3 flex flex-col items-center md:items-start">
             <div className={styles.imageWrapper}>
-              <img src="/images/ts-logo.png" alt="Tim Stearns logo" />
+              <img src="/images/ts-logo.png" alt="Thomas Reddy logo" />
               <div className={styles.imageCaption}>
                 <div className="mx-auto flex max-w-[60%] flex-col items-center text-center text-sky-300">
                   <span className="text-xs font-mono uppercase tracking-widest">{site.hero.title}</span>
